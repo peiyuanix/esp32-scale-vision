@@ -1,0 +1,4 @@
+build/
+captures/
+local_config.h
+local_config.json
